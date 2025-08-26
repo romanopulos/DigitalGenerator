@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DigitalQuatationReceiver": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

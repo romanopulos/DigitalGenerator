@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<UdpSettings>
+	<Quotationrange MinQ ="1" MaxQ="1000000">
+		Quotation Range for generating
+	</Quotationrange>
+	<MulticastGroupAddress>
+		"FF01::1"
+	</MulticastGroupAddress>
+	<RemotePort>
+		1000
+	</RemotePort>
+	<UdpMulticastList>
+		<UdpReceiver
+			IpAdress = "FF01::1"
+			Port="7777">
+		</UdpReceiver>
+		<UdpReceiver
+			IpAdress = "FF01::1"
+			Port="1000">
+		</UdpReceiver>
+		<UdpReceiver
+			IpAdress = "FF01::1"
+			Port="1000">
+		</UdpReceiver>
+		<UdpReceiver
+			IpAdress = "FF01::1"
+			Port="1000">
+		</UdpReceiver>
+		<UdpReceiver
+			IpAdress = "FF01::1"
+			Port="5">
+		</UdpReceiver>	
+	</UdpMulticastList>
+</UdpSettings> 

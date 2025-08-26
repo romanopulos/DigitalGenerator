@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DigitalGenerator": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
